@@ -1,0 +1,13 @@
+REPORTE BASE - AGRODATA INTEGRIDAD PRO
+======================================
+
+Este archivo sirve como referencia inicial. La versión final del sistema genera reportes reales desde la web en tres formatos:
+
+1. TXT: resumen legible del análisis.
+2. JSON: datos estructurados con registros, resumen, fecha de generación y alertas.
+3. PDF: reporte técnico descargable usando jsPDF.
+
+Para generar un reporte final:
+- Ejecutar el proyecto.
+- Presionar "Analizar datos".
+- Usar cualquiera de los botones de exportación.
